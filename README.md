@@ -1,10 +1,14 @@
-# Deep structural equality
+# Structural Equality Matcher
 
-Compare nested objects/arrays for structural equality — dependency-free.
+A no-frills tool for comparing nested objects and arrays for structural equality, without the need for external dependencies or running services.
 
-No dependencies, no service to run — just the standard library.
+Built with the standard library.
 
+```python
+# Example usage
 ```
 deepequal.ts
 ```
-See the test next to the source for usage.
+```
+
+Check the accompanying test file for more examples on how to use it.
