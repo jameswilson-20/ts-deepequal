@@ -1,11 +1,10 @@
 # Deep structural equality
 
-Compare nested objects/arrays for structural equality — dependency-free.
+Checking nested objects and arrays for exact structural matches usually pulls in heavy assertion libraries. Skip the extra bloat.
 
-TypeScript Deepequal uses only the typescript standard library; there is no service or dependency to install.
+This TypeScript implementation relies strictly on the standard library. You do not need to install external packages or connect to remote services just to verify your data payloads.
 
 ```
 deepequal.ts
 ```
-
-Run the TypeScript Deepequal test next to the implementation for concrete examples.
+Execute the test suite located right next to the core logic. It walks through the edge cases and shows exactly how the comparisons handle tricky nested structures.
