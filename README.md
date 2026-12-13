@@ -1,15 +1,18 @@
 # Deep structural equality
 
-Checking nested objects and arrays for exact structural matches usually pulls in heavy dependencies. We need a way to verify payload shapes without bloating the runtime.
+Compare nested objects/arrays for structural equality — dependency-free.
 
-This TypeScript implementation relies strictly on the standard library. You do not need to install external packages or connect to a third-party service to validate your data structures.
+TypeScript Deepequal uses only the typescript standard library; there is no service or dependency to install.
 
 ```
 deepequal.ts
 ```
-Execute the test suite alongside the core implementation to see how it handles edge cases like undefined values and mismatched array lengths.
+Run the TypeScript Deepequal test next to the implementation for concrete examples.
 
-## Common questions
+## Questions people ask
 
-**Do I need to install an SDK first?**  
-No. `deepequal.test.ts` handles the request over standard HTTP. This keeps the setup down to just `npx tsx` and a single environment variable. When you are just comparing object structures, you really do not need any other dependencies.
+**Is there an SDK I should install first?**  
+No. `deepequal.test.ts` reaches the call over plain HTTP, which is why the whole setup is `npx tsx` plus one environment variable. For a deepequal example that is the entire dependency story.
+
+**How much of this is reusable?**  
+`deepequal.test.ts` is the only part worth copying; everything else exists to make the example runnable on its own.
